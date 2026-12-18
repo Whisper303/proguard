@@ -1,0 +1,14 @@
+{
+  "name": "proguard-marketplace",
+  "owner": {
+    "name": "ProGuard"
+  },
+  "plugins": [
+    {
+      "name": "proguard",
+      "source": "./proguard",
+      "version": "0.3.0",
+      "description": "Budgeted pro advisor and local model guard for Claude Code"
+    }
+  ]
+}

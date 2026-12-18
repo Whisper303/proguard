@@ -1,0 +1,4 @@
+{
+  "description": "ProGuard hooks. install.py rewrites this file with local absolute paths before installing.",
+  "hooks": {}
+}

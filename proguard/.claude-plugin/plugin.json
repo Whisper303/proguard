@@ -1,0 +1,15 @@
+{
+  "name": "proguard",
+  "version": "0.3.0",
+  "description": "Keeps the main Claude Code loop on DeepSeek Flash, allows a budgeted read-only Pro advisor, and reduces screenshot/image token waste.",
+  "author": {
+    "name": "ProGuard"
+  },
+  "defaultEnabled": true,
+  "keywords": [
+    "budget",
+    "deepseek",
+    "advisor",
+    "proxy"
+  ]
+}

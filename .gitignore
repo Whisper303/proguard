@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.log
+/proguard/proguard
+/proguard/proguard.cmd
+.proguard/
+*.tmp
